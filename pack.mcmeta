@@ -1,0 +1,9 @@
+{
+   "pack": {
+      "pack_format": 18,
+      "min_format": 18,
+      "max_format": 69,
+      "supported_formats": [18, 69],
+      "description": "Curios API support by piscopancer"
+   }
+}
